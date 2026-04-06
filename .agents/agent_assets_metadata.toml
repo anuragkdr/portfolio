@@ -1,0 +1,8 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "A_0wCwv3fbsUIMmjTnj_Y"
+uri = "file://artifacts/portfolio/public/hero-bg.png"
+type = "image"
+title = "Cybersecurity hero background"
